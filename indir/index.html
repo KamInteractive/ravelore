@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RaveLore | Google Play</title>
+  <meta name="description" content="RaveLore - yapay zekâ ile rol yapma ve hikâye. Google Play'de ücretsiz başla. / AI roleplay and storytelling, free to start on Google Play.">
+  <meta property="og:title" content="RaveLore | Google Play">
+  <meta property="og:description" content="Dünya hazır. Hikâyeyi sen yaz. / The world is ready. You write the story.">
+  <meta property="og:image" content="https://kaminteractive.github.io/ravelore/assets/og.jpg">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px;
+      background: radial-gradient(circle at 50% 0%, rgba(139,92,246,.35), transparent 60%), #070614; color: #e2e8f0;
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; text-align: center; }
+    main { width: 100%; max-width: 420px; }
+    img { width: 132px; height: 132px; border-radius: 28px; box-shadow: 0 12px 40px rgba(139,92,246,.45); }
+    h1 { margin: 20px 0 4px; font-size: 30px; letter-spacing: .5px; color: #fff; }
+    p { margin: 6px 0; color: #a5a0c8; line-height: 1.5; }
+    .tr { color: #ede9fe; font-size: 18px; font-weight: 600; margin-top: 18px; }
+    a.btn { display: block; margin: 22px auto 0; padding: 18px 20px; border-radius: 18px; text-decoration: none; font-weight: 800; font-size: 18px;
+      color: #fff; background: linear-gradient(90deg, #7c3aed, #8b5cf6); box-shadow: 0 10px 30px rgba(124,58,237,.45); }
+    a.alt { display: inline-block; margin-top: 16px; color: #a78bfa; font-size: 14px; }
+    small { display: block; margin-top: 28px; color: #6f6a92; font-size: 12px; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="../assets/icon-192.jpg" alt="RaveLore">
+    <h1>RaveLore</h1>
+    <p class="tr">Dünya hazır. Hikâyeyi sen yaz.</p>
+    <p>The world is ready. You write the story.</p>
+    <a class="btn" id="play" href="https://play.google.com/store/apps/details?id=com.ravelore.app">Google Play'de aç • Open on Google Play</a>
+    <a class="alt" id="market" href="market://details?id=com.ravelore.app">Play Store uygulamasında aç / Open in the Play Store app</a>
+    <small>Android • Ücretsiz başla / Free to start • TR • EN • ES • PT • 18+<br>Tüm hikâyeler kurgudur / Everything it writes is fiction • Reklam ve uygulama içi satın alma içerir / Contains ads and in-app purchases<br>© Kam Interactive</small>
+  </main>
+  <script>
+    // Android'de kısa bir beklemeden sonra Play Store sayfasına yönlendir; olmazsa yukarıdaki düğmeler çalışır.
+    (function () {
+      if (/Android/i.test(navigator.userAgent)) {
+        setTimeout(function () {
+          window.location.href = document.getElementById('play').href;
+        }, 700);
+      }
+    })();
+  </script>
+</body>
+</html>
