@@ -90,7 +90,7 @@ button.primary:disabled { opacity: .6; cursor: default; }
 /* home: hero with phone, plans table, questions */
 .hero.split { align-items: center; }
 .hero-shot { display: none; }
-.hero-shot img { display: block; width: 100%; max-width: 250px; height: auto; margin: 0 auto; border-radius: 26px; border: 1px solid var(--border); box-shadow: 0 24px 70px rgba(139, 92, 246, 0.28); }
+.hero-shot img { display: block; width: 100%; max-width: 280px; height: auto; margin: 0 auto; border-radius: 26px; border: 1px solid var(--border); box-shadow: 0 24px 70px rgba(139, 92, 246, 0.28); }
 .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 18px 0 14px; }
 .hero-actions .cta { margin-top: 0; }
 .cta.ghost { background: transparent; border: 1px solid var(--border); color: var(--text); }
@@ -100,6 +100,12 @@ button.primary:disabled { opacity: .6; cursor: default; }
   .hero.split { grid-template-columns: 1.3fr 0.7fr; }
   .hero-shot { display: block; }
   .shots .only-mobile { display: none; }
+  .shots { margin-top: 26px; }
+}
+/* wide screens: all five pictures side by side, a little wider than the text column */
+@media (min-width: 1180px) {
+  .shots { width: 1140px; margin-left: calc(50% - 570px); overflow: visible; }
+  .shots img { width: calc((100% - 56px) / 5); height: auto; }
 }
 .card[id] { scroll-margin-top: 16px; }
 .table-wrap { overflow-x: auto; margin-bottom: 14px; }
